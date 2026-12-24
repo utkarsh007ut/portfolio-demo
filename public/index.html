@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-one"></div>
+    <div class="ambient-orb ambient-orb-two"></div>
+    <div class="ambient-orb ambient-orb-three"></div>
+    <div class="ambient-orb ambient-orb-four"></div>
+    <div class="ambient-sheen"></div>
+    <div class="ambient-grain"></div>
+</div>
+<div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
+<header class="site-header">
+    <nav class="navbar">
+        <a class="brand" href="./">Alex Carter</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <section id="hero" class="hero">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-grid"></div>
+            <div class="hero-halo"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <p class="eyebrow"><span class="eyebrow-rule"></span>Portfolio</p>
+                <h1>
+                    <span class="hero-greeting">Hello, I am</span>
+                    <span class="hero-name">Alex Carter</span>
+                </h1>
+                <p class="hero-tagline">I am a developer who enjoys building clean, fast and friendly web applications.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View Projects</a>
+                    <a class="button button-ghost" href="#contact">Get in Touch</a>
+                    <a class="button button-ghost" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <div class="hero-photo-ring" aria-hidden="true"></div>
+                <div class="hero-photo-orbit" aria-hidden="true"><span></span></div>
+                <img src="images/profile.svg" alt="Alex Carter avatar" width="420" height="420" loading="eager">
+            </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="section-head">
+            <p class="section-eyebrow">01</p>
+            <h2>About</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <div class="about-content">
+            <p class="about-lead">I build web applications with a focus on simple design, responsive interfaces and reliable code.</p>
+            <p>This is a demo portfolio. All names, projects and contact details are fictional.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+        <div class="section-head">
+            <p class="section-eyebrow">02</p>
+            <h2>Skills</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <div class="skill-list">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">HTML &amp; CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">React</span>
+        </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+        <div class="section-head">
+            <p class="section-eyebrow">03</p>
+            <h2>Featured Projects</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <div class="project-grid">
+            <article class="project-card">
+                <div class="project-card-top">
+                    <span class="project-index">1</span>
+                    <span class="project-arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h3>Task Tracker</h3>
+                <p>A simple board for planning weekly tasks, with labels, due dates and progress tracking.</p>
+                <p class="project-tech">Java, Spring Boot, MySQL</p>
+            </article>
+            <article class="project-card">
+                <div class="project-card-top">
+                    <span class="project-index">2</span>
+                    <span class="project-arrow" aria-hidden="true">&rarr;</span>
+                </div>
+                <h3>Book Library</h3>
+                <p>A catalogue app for searching, borrowing and returning books in a small community library.</p>
+                <p class="project-tech">React, JavaScript, SQL</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+        <div class="section-head">
+            <p class="section-eyebrow">04</p>
+            <h2>Contact</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+        </div>
+        <p class="contact-note">Feel free to reach out for opportunities, collaborations, or a friendly hello.</p>
+
+        <div class="contact-links">
+            <a class="contact-link" href="mailto:alex.carter@example.com">
+                <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                </span>
+                <span class="contact-text">alex.carter@example.com</span>
+            </a>
+            <a class="contact-link" href="tel:+910000000000">
+                <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="contact-text">+91 00000 00000</span>
+            </a>
+            <a class="contact-link" href="https://github.com/" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.31-.54-1.54.12-3.21 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.02 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.67.25 2.9.12 3.21.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .5z"/></svg>
+                </span>
+                <span class="contact-text">GitHub</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+                </span>
+                <span class="contact-text">LinkedIn</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-brand">Alex Carter</p>
+        <p class="footer-note">Designed &amp; built with care.</p>
+        <p class="footer-copy">&copy; <span>2026</span> <span>Alex Carter</span>. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
